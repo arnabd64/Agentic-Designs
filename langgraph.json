@@ -1,0 +1,7 @@
+{
+    "env": ".env",
+    "dependencies": ["."],
+    "graphs": {
+        "Conversation-Agent": "./conversation_agent/agent.py:agent"
+    }
+}
