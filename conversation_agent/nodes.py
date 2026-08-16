@@ -1,6 +1,6 @@
+from langchain_core.messages import SystemMessage
 from langchain_core.runnables import RunnableConfig
 from langchain_google_genai import ChatGoogleGenerativeAI
-from langchain_core.messages import SystemMessage
 
 from conversation_agent.schemas import State
 
@@ -16,7 +16,10 @@ async def call_llm(state: State, config: RunnableConfig) -> State:
 
     # define the llm
     llm = ChatGoogleGenerativeAI(
-        model=model, max_tokens=max_tokens, temperature=temperature, thinking_level="minimal"
+        model=model,
+        max_tokens=max_tokens,
+        temperature=temperature,
+        thinking_level="minimal",
     )
 
     # return response

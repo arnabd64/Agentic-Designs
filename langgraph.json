@@ -2,6 +2,7 @@
     "env": ".env",
     "dependencies": ["."],
     "graphs": {
-        "Conversation-Agent": "./conversation_agent/agent.py:agent"
+        "Conversation-Agent": "./conversation_agent/agent.py:agent",
+        "Thinking-Agent": "./thinking_agent/agent.py:agent"
     }
 }
